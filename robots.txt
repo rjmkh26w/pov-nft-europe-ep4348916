@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pov-nft-europe-ep4348916.vercel.app/sitemap.xml
